@@ -11,7 +11,6 @@ A full-stack banking application built using the MERN stack (MongoDB, Express.js
 * 🔄 Deposit & Withdraw Money
 * 📜 Transaction History
 * 🛡️ Secure API with Authentication & Authorization
-* 📱 Responsive UI
 
 ---
 
@@ -109,13 +108,11 @@ npm start
 
 ## 🧪 Future Improvements
 
-* 🏦 Multi-account support
 * 📊 Analytics dashboard
 * 📩 Email/SMS notifications
-* 🔐 Two-factor authentication
 * ☁️ Deployment (Docker, AWS)
 * ☁️ AI chatbot
-
+  
 ---
 
 ## 📄 License
